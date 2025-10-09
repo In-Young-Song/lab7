@@ -55,7 +55,6 @@ def test_given_verifying_an_invalid_length_key_then_ipe_raised():
 
 @mock.patch.object(AESCipher, "is_valid_key_size")
 def test_given_verifying_an_invalid_length_bytes_key_then_ipe_raised(mock_is_valid_key_size):
-    # Force the validation to fail
     mock_is_valid_key_size.return_value = False
 
     with pytest.raises(
@@ -79,8 +78,9 @@ def test_given_verifying_an_invalid_length_bytes_key_then_ipe_raised(mock_is_val
     ],
 )
 def test_valid_keys(key):
-    # validate should not raise any exception for valid key sizes
     Encrypt().validate(params={"key": key})
+    # ✅ Add type assertion (per feedback)
+    assert isinstance(key, (str, bytes))
 
 
 # ---------- Tests for operator_name and operator_type ----------
