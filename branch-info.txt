@@ -1,5 +1,12 @@
 Branches in this repo (with details):
 
+- dependabot/docker/presidio-anonymizer/python-3.14-windowsservercore
+  SHA: 02ca14723a5932be1ac47267d307950deb9e6b52
+  Commits: 3
+  Recent commits:
+    02ca147 | Author: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com> | Committer: GitHub <noreply@github.com> | Date: 2025-10-09T17:09:41Z | Bump python in /presidio-anonymizer
+    77730ae | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-10-09T17:08:53Z | Auto-update branch-info.txt
+    12b294a | Author: In Young Song <231744384+In-Young-Song@users.noreply.github.com> | Committer: GitHub <noreply@github.com> | Date: 2025-10-09T13:08:43-04:00 | Initial commit
 - dependabot/github_actions/actions/checkout-5
   SHA: b90c249f7b3a9631ffd16f2ffa52b00007ed57e9
   Commits: 3
@@ -8,8 +15,9 @@ Branches in this repo (with details):
     77730ae | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-10-09T17:08:53Z | Auto-update branch-info.txt
     12b294a | Author: In Young Song <231744384+In-Young-Song@users.noreply.github.com> | Committer: GitHub <noreply@github.com> | Date: 2025-10-09T13:08:43-04:00 | Initial commit
 - main
-  SHA: 77730aef3e722fddebbbbdc47c88662d78dde441
-  Commits: 2
+  SHA: bc761c4fe223ca2af0f9223b6d705e7e8db0de16
+  Commits: 3
   Recent commits:
+    bc761c4 | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-10-09T17:09:35Z | Auto-update branch-info.txt
     77730ae | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-10-09T17:08:53Z | Auto-update branch-info.txt
     12b294a | Author: In Young Song <231744384+In-Young-Song@users.noreply.github.com> | Committer: GitHub <noreply@github.com> | Date: 2025-10-09T13:08:43-04:00 | Initial commit
