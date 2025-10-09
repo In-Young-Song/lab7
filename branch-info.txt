@@ -24,11 +24,11 @@ Branches in this repo (with details):
     7ca46db | Author: In Young Song <231744384+In-Young-Song@users.noreply.github.com> | Committer: In Young Song <231744384+In-Young-Song@users.noreply.github.com> | Date: 2025-10-09T17:36:39Z | Add logger test for RecognizerResult
     2fcd816 | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-10-09T17:09:51Z | Auto-update branch-info.txt
 - main
-  SHA: 99c68f4f6b3a0a6b9318e0b4b7c0e24e32b7dfd0
-  Commits: 19
+  SHA: 6bd40dd1523a3ba546e45b28b6f79f2df86cf028
+  Commits: 21
   Recent commits:
+    6bd40dd | Author: In Young Song <231744384+In-Young-Song@users.noreply.github.com> | Committer: In Young Song <231744384+In-Young-Song@users.noreply.github.com> | Date: 2025-10-09T18:18:52Z | Add type assertion to test_valid_keys for encrypt operator
+    9c86901 | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-10-09T18:17:00Z | Auto-update branch-info.txt
     99c68f4 | Author: In Young Song <231744384+In-Young-Song@users.noreply.github.com> | Committer: In Young Song <231744384+In-Young-Song@users.noreply.github.com> | Date: 2025-10-09T18:16:47Z | Add keyword asserts to test_logger for full coverage
     413543a | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-10-09T18:14:34Z | Auto-update branch-info.txt
     0d90937 | Author: In Young Song <231744384+In-Young-Song@users.noreply.github.com> | Committer: In Young Song <231744384+In-Young-Song@users.noreply.github.com> | Date: 2025-10-09T18:14:02Z | Add key type assertion to test_valid_keys
-    e631ec6 | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-10-09T18:06:14Z | Auto-update branch-info.txt
-    54e3490 | Author: In Young Song <231744384+In-Young-Song@users.noreply.github.com> | Committer: In Young Song <231744384+In-Young-Song@users.noreply.github.com> | Date: 2025-10-09T18:05:31Z | Fix test_logger to include call_args and log message asserts
