@@ -71,10 +71,10 @@ def test_given_verifying_an_invalid_length_bytes_key_then_ipe_raised(mock_is_val
     ],
 )
 def test_valid_keys(key):
-    # ✅ Check that key is either string or bytes
+    #  Check that key is either string or bytes
     assert isinstance(key, (str, bytes))
 
-    # ✅ Call validate to ensure no exceptions are raised for valid key sizes
+    #  Call validate to ensure no exceptions are raised for valid key sizes
     Encrypt().validate(params={"key": key})
 
 
