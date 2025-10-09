@@ -24,11 +24,11 @@ Branches in this repo (with details):
     7ca46db | Author: In Young Song <231744384+In-Young-Song@users.noreply.github.com> | Committer: In Young Song <231744384+In-Young-Song@users.noreply.github.com> | Date: 2025-10-09T17:36:39Z | Add logger test for RecognizerResult
     2fcd816 | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-10-09T17:09:51Z | Auto-update branch-info.txt
 - main
-  SHA: 0cf5b9ba2f5f7367259afd8bcc5cd081b711d50f
-  Commits: 23
+  SHA: 14db423f6539657c8f06c9601950de3973e75066
+  Commits: 25
   Recent commits:
+    14db423 | Author: In Young Song <231744384+In-Young-Song@users.noreply.github.com> | Committer: In Young Song <231744384+In-Young-Song@users.noreply.github.com> | Date: 2025-10-09T18:27:13Z | Fix test_valid_keys: add type check and validate() call
+    fc2ef92 | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-10-09T18:22:57Z | Auto-update branch-info.txt
     0cf5b9b | Author: In Young Song <231744384+In-Young-Song@users.noreply.github.com> | Committer: In Young Song <231744384+In-Young-Song@users.noreply.github.com> | Date: 2025-10-09T18:21:23Z | Add type assertion to test_valid_keys for encrypt operator
     9b6bdaa | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-10-09T18:21:09Z | Auto-update branch-info.txt
     6bd40dd | Author: In Young Song <231744384+In-Young-Song@users.noreply.github.com> | Committer: In Young Song <231744384+In-Young-Song@users.noreply.github.com> | Date: 2025-10-09T18:18:52Z | Add type assertion to test_valid_keys for encrypt operator
-    9c86901 | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-10-09T18:17:00Z | Auto-update branch-info.txt
-    99c68f4 | Author: In Young Song <231744384+In-Young-Song@users.noreply.github.com> | Committer: In Young Song <231744384+In-Young-Song@users.noreply.github.com> | Date: 2025-10-09T18:16:47Z | Add keyword asserts to test_logger for full coverage
