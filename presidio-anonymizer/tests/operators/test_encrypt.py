@@ -9,21 +9,16 @@ from presidio_anonymizer.operators import OperatorType
 # ---------- Tests for operate() ----------
 
 @mock.patch.object(AESCipher, "encrypt")
-def test_given_anonymize_then_aes_encrypt_called_and_its_result_is_returned(
-    mock_encrypt,
-):
+def test_given_anonymize_then_aes_encrypt_called_and_its_result_is_returned(mock_encrypt):
     expected_anonymized_text = "encrypted_text"
     mock_encrypt.return_value = expected_anonymized_text
 
     anonymized_text = Encrypt().operate(text="text", params={"key": "key"})
-
     assert anonymized_text == expected_anonymized_text
 
 
 @mock.patch.object(AESCipher, "encrypt")
-def test_given_anonymize_with_bytes_key_then_aes_encrypt_result_is_returned(
-    mock_encrypt,
-):
+def test_given_anonymize_with_bytes_key_then_aes_encrypt_result_is_returned(mock_encrypt):
     expected_anonymized_text = "encrypted_text"
     mock_encrypt.return_value = expected_anonymized_text
 
@@ -31,7 +26,6 @@ def test_given_anonymize_with_bytes_key_then_aes_encrypt_result_is_returned(
         text="text",
         params={"key": b"1111111111111111"}
     )
-
     assert anonymized_text == expected_anonymized_text
 
 
@@ -55,9 +49,7 @@ def test_given_verifying_an_invalid_length_key_then_ipe_raised():
 
 @mock.patch.object(AESCipher, "is_valid_key_size")
 def test_given_verifying_an_invalid_length_bytes_key_then_ipe_raised(mock_is_valid_key_size):
-    # Force the validation to fail
     mock_is_valid_key_size.return_value = False
-
     with pytest.raises(
         InvalidParamError,
         match="Invalid input, key must be of length 128, 192 or 256 bits",
@@ -79,10 +71,10 @@ def test_given_verifying_an_invalid_length_bytes_key_then_ipe_raised(mock_is_val
     ],
 )
 def test_valid_keys(key):
-    # ✅ Check that the key type is valid
+    # ✅ Check that key is either string or bytes
     assert isinstance(key, (str, bytes))
 
-    # validate should not raise any exception for valid key sizes
+    # ✅ Call validate to ensure no exceptions are raised for valid key sizes
     Encrypt().validate(params={"key": key})
 
 
