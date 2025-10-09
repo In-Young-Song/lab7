@@ -257,17 +257,17 @@ def test_logger(mock_logger):
     create_recognizer_result(entity_type, score, start, end)
 
     # Verify logger.info was called
-    mock_logger.info.assert_called()
+    mock_logger.info.assert_called_once()
 
-    # ✅ Retrieve the log message from call_args
+    # Retrieve the log message from call_args
     log_args, _ = mock_logger.info.call_args
     log_message = log_args[0]
 
-    # ✅ Check that expected values are present in the log message
-    assert entity_type in log_message
-    assert str(start) in log_message
-    assert str(end) in log_message
-    assert f"{score:.2f}" in log_message
+    # Verify expected values appear in the log message
+    assert f"entity_type='{entity_type}'" in log_message
+    assert f"start={start}" in log_message
+    assert f"end={end}" in log_message
+    assert f"score={score:.2f}" in log_message
 
 
 def create_recognizer_result(entity_type: str, score: float, start: int, end: int):
