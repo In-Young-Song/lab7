@@ -65,6 +65,24 @@ def test_given_verifying_an_invalid_length_bytes_key_then_ipe_raised(mock_is_val
         Encrypt().validate(params={"key": b"1111111111111111"})
 
 
+# ---------- Parametrized test for valid key sizes (Task 4) ----------
+
+@pytest.mark.parametrize(
+    "key",
+    [
+        "A" * 16,  # 128-bit string
+        "B" * 24,  # 192-bit string
+        "C" * 32,  # 256-bit string
+        b"A" * 16,  # 128-bit bytes
+        b"B" * 24,  # 192-bit bytes
+        b"C" * 32,  # 256-bit bytes
+    ],
+)
+def test_valid_keys(key):
+    # validate should not raise any exception for valid key sizes
+    Encrypt().validate(params={"key": key})
+
+
 # ---------- Tests for operator_name and operator_type ----------
 
 def test_operator_name():
