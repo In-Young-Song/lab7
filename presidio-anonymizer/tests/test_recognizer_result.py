@@ -287,8 +287,18 @@ def test_given_negative_start_or_endpoint_then_we_fail(start, end):
 from unittest import mock
 @mock.patch.object(RecognizerResult, "logger")
 def test_logger(mock_logger):
-    # replace the following line of `pass` with your test implementation
-    pass
+    entity_type = "TEST-ENTITY"
+    start = 10
+    end = 20
+    score = 0.85
+
+    # 👇 this line actually creates the recognizer result
+    create_recognizer_result(entity_type, score, start, end)
+
+    # 👇 now we assert that logger.info was called once
+    mock_logger.info.assert_called_once_with(
+        f"created analyzer result: entity_type='{entity_type}', start={start}, end={end}, score={score:.2f}"
+    )
 
 def create_recognizer_result(entity_type: str, score: float, start: int, end: int):
     data = {"entity_type": entity_type, "score": score, "start": start, "end": end}
