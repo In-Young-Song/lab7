@@ -1,12 +1,14 @@
 Branches in this repo (with details):
 
-- dependabot/docker/presidio-anonymizer/python-3.14-windowsservercore
-  SHA: 02ca14723a5932be1ac47267d307950deb9e6b52
-  Commits: 3
+- dependabot/docker/presidio-anonymizer/python-3.15.0a5-windowsservercore
+  SHA: f70e10d86a7c1b314b9e83dcb8973d22c9949dea
+  Commits: 28
   Recent commits:
-    02ca147 | Author: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com> | Committer: GitHub <noreply@github.com> | Date: 2025-10-09T17:09:41Z | Bump python in /presidio-anonymizer
-    77730ae | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-10-09T17:08:53Z | Auto-update branch-info.txt
-    12b294a | Author: In Young Song <231744384+In-Young-Song@users.noreply.github.com> | Committer: GitHub <noreply@github.com> | Date: 2025-10-09T13:08:43-04:00 | Initial commit
+    f70e10d | Author: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com> | Committer: GitHub <noreply@github.com> | Date: 2026-02-01T10:49:06Z | Bump python in /presidio-anonymizer
+    1b7db00 | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-11-24T11:54:33Z | Auto-update branch-info.txt
+    8097662 | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-10-09T18:27:24Z | Auto-update branch-info.txt
+    14db423 | Author: In Young Song <231744384+In-Young-Song@users.noreply.github.com> | Committer: In Young Song <231744384+In-Young-Song@users.noreply.github.com> | Date: 2025-10-09T18:27:13Z | Fix test_valid_keys: add type check and validate() call
+    fc2ef92 | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-10-09T18:22:57Z | Auto-update branch-info.txt
 - dependabot/github_actions/actions/checkout-6
   SHA: 0312797acc68c1f43fb2ead3b4d96e3fbb4ed2e1
   Commits: 27
@@ -26,11 +28,11 @@ Branches in this repo (with details):
     7ca46db | Author: In Young Song <231744384+In-Young-Song@users.noreply.github.com> | Committer: In Young Song <231744384+In-Young-Song@users.noreply.github.com> | Date: 2025-10-09T17:36:39Z | Add logger test for RecognizerResult
     2fcd816 | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-10-09T17:09:51Z | Auto-update branch-info.txt
 - main
-  SHA: 8097662c923f64725b44f5e2089e0038db02bba1
-  Commits: 26
+  SHA: 1b7db00c0fb94eac30a68283db8b4a5e0145e0b0
+  Commits: 27
   Recent commits:
+    1b7db00 | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-11-24T11:54:33Z | Auto-update branch-info.txt
     8097662 | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-10-09T18:27:24Z | Auto-update branch-info.txt
     14db423 | Author: In Young Song <231744384+In-Young-Song@users.noreply.github.com> | Committer: In Young Song <231744384+In-Young-Song@users.noreply.github.com> | Date: 2025-10-09T18:27:13Z | Fix test_valid_keys: add type check and validate() call
     fc2ef92 | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-10-09T18:22:57Z | Auto-update branch-info.txt
     0cf5b9b | Author: In Young Song <231744384+In-Young-Song@users.noreply.github.com> | Committer: In Young Song <231744384+In-Young-Song@users.noreply.github.com> | Date: 2025-10-09T18:21:23Z | Add type assertion to test_valid_keys for encrypt operator
-    9b6bdaa | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-10-09T18:21:09Z | Auto-update branch-info.txt
